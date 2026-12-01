@@ -1,6 +1,5 @@
 <!doctype html>
-<html lang="ru">
-<head>
+<html lang="ru"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f6f5f0">
@@ -17,23 +16,23 @@ dialog{border:1px solid var(--line);padding:0;border-radius:20px;width:min(670px
 </style>
 </head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute"><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h13v17H6a2 2 0 0 1 0-4h13M8 7h7m-7 4h5"/></symbol><symbol id="i-sound" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5m4 4a4 4 0 0 1 0 6m2.8-8.8a8 8 0 0 1 0 11.6"/></symbol><symbol id="i-sentence" viewBox="0 0 24 24"><path d="M4 7h16M4 12h6m4 0h6M4 17h12"/></symbol></svg>
-<header class="top"><div class="wrap"><div class="brand"><span class="mark" aria-hidden="true">✦</span>Word Orbit</div><button id="manage" class="btn" type="button"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Мои уроки</button></div></header>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute"><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h13v17H6a2 2 0 0 1 0-4h13M8 7h7m-7 4h5"></path></symbol><symbol id="i-sound" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5m4 4a4 4 0 0 1 0 6m2.8-8.8a8 8 0 0 1 0 11.6"></path></symbol><symbol id="i-sentence" viewBox="0 0 24 24"><path d="M4 7h16M4 12h6m4 0h6M4 17h12"></path></symbol></svg>
+<header class="top"><div class="wrap"><div class="brand"><span class="mark" aria-hidden="true">✦</span>Word Orbit</div><button id="manage" class="btn" type="button"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>Мои уроки</button></div></header>
 <section class="hero"><div class="wrap"><div class="hero-copy"><p class="kicker"><span aria-hidden="true">✦</span> Тренажёр английского</p><h1>Словарная практика</h1><p>Выбери урок и начни тренировку.</p></div></div></section>
 <main class="wrap page">
 <div class="modes" role="group" aria-label="Режим тренировки">
 <button class="mode" data-mode="translation" type="button" aria-pressed="true"><span class="mode-icon" aria-hidden="true">A/Я</span><span><strong>Перевод слов</strong><small>С английского на русский и обратно</small></span><span class="mode-dot" aria-hidden="true"></span></button>
-<button class="mode" data-mode="sentence" type="button" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true"><use href="#i-sentence"/></svg></span><span><strong>Слово в предложении</strong><small>Подбери английское слово по смыслу</small></span><span class="mode-dot" aria-hidden="true"></span></button>
+<button class="mode" data-mode="sentence" type="button" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true"><use href="#i-sentence"></use></svg></span><span><strong>Слово в предложении</strong><small>Подбери английское слово по смыслу</small></span><span class="mode-dot" aria-hidden="true"></span></button>
 </div>
 <div class="workspace">
 <aside class="panel settings"><h2>Настройки</h2><div><label class="label" for="lesson">Блок слов</label><div class="select-wrap"><select id="lesson"></select></div><p id="lesson-meta" class="lesson-meta"></p></div><fieldset id="direction" class="direction"><legend class="label">Направление</legend><div class="segments"><button type="button" data-direction="en-ru" aria-pressed="true" aria-label="С английского на русский">EN → RU</button><button type="button" data-direction="ru-en" aria-pressed="false" aria-label="С русского на английский">RU → EN</button></div></fieldset><label class="switch-row" for="shuffle">Перемешать слова<input class="switch" id="shuffle" type="checkbox" role="switch"></label></aside>
 <section class="panel card" aria-label="Тренировка">
 <div class="card-head"><span id="counter"></span><div class="bar" id="progress" role="progressbar" aria-label="Прогресс"><span></span></div><span class="score" id="score"></span></div>
-<div class="exercise" id="exercise"><div class="prompt"><p class="prompt-label" id="prompt-label"></p><div class="wordline"><h2 class="word" id="word"></h2><button class="audio" id="prompt-audio" type="button" aria-label="Прослушать слово"><svg class="icon" aria-hidden="true"><use href="#i-sound"/></svg></button></div><p class="ipa" id="ipa"></p></div>
-<form class="answer-form" id="answer-form"><label class="label" for="answer">Твой ответ</label><div class="answer-row"><input id="answer" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn primary" id="check" type="submit">Проверить</button><button class="btn primary" id="next" type="button" hidden>Дальше</button></div></form>
-<div id="live" role="status" aria-live="polite"><div class="feedback" id="feedback" hidden><strong id="feedback-title"></strong><div class="solution"><span id="solution"></span><button class="audio" id="solution-audio" type="button" aria-label="Прослушать слово"><svg class="icon" aria-hidden="true"><use href="#i-sound"/></svg></button></div></div><p class="speech-status" id="speech-status" hidden></p></div>
+<div class="exercise" id="exercise"><div class="prompt"><p class="prompt-label" id="prompt-label"></p><div class="wordline"><h2 class="word" id="word"></h2><button class="audio" id="prompt-audio" type="button" aria-label="Прослушать слово"><svg class="icon" aria-hidden="true"><use href="#i-sound"></use></svg></button></div><p class="ipa" id="ipa"></p></div>
+<form class="answer-form" id="answer-form"><label class="label" for="answer">Твой ответ</label><div class="answer-row"><input id="answer" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn primary" id="check" type="submit">Проверить</button><button class="btn primary" id="next" type="button" hidden="">Дальше</button></div></form>
+<div id="live" role="status" aria-live="polite"><div class="feedback" id="feedback" hidden=""><strong id="feedback-title"></strong><div class="solution"><span id="solution"></span><button class="audio" id="solution-audio" type="button" aria-label="Прослушать слово"><svg class="icon" aria-hidden="true"><use href="#i-sound"></use></svg></button></div></div><p class="speech-status" id="speech-status" hidden=""></p></div>
 <div class="actions"><button type="button" class="btn quiet" id="reveal">Показать ответ</button></div></div>
-<div id="finish" class="finish" hidden><div class="star" aria-hidden="true">✦</div><h2 id="finish-title" tabindex="-1">Блок пройден</h2><p id="finish-score"></p><button class="btn primary" id="restart" type="button">Начать заново</button><button class="btn" id="retry" type="button">Повторить ошибки</button></div>
+<div id="finish" class="finish" hidden=""><div class="star" aria-hidden="true">✦</div><h2 id="finish-title" tabindex="-1">Блок пройден</h2><p id="finish-score"></p><button class="btn primary" id="restart" type="button">Начать заново</button><button class="btn" id="retry" type="button">Повторить ошибки</button></div>
 </section>
 </div>
 <footer class="foot"><span>Word Orbit · Английский по урокам</span><span><kbd>Enter</kbd> — проверить ответ или перейти дальше</span></footer>
@@ -41,46 +40,21 @@ dialog{border:1px solid var(--line);padding:0;border-radius:20px;width:min(670px
 <dialog id="editor" aria-labelledby="editor-heading"><div class="dialog-head"><div><h2 id="editor-heading">Мои уроки</h2><p class="muted" style="margin:2px 0 0">Добавляй новые блоки и обновляй словари уроков.</p></div><form method="dialog"><button class="btn close" aria-label="Закрыть" type="submit">×</button></form></div>
 <div class="dialog-body"><form id="edit-form">
 <div class="editor-field"><label class="label" for="edit-lesson">Урок для редактирования</label><div class="select-wrap"><select id="edit-lesson"></select></div></div>
-<div class="editor-field"><label class="label" for="lesson-name">Название урока</label><input id="lesson-name" type="text" maxlength="100" required placeholder="Например, Урок 4 · Природа"></div>
-<div class="editor-field"><label class="label" for="lesson-words">Слова урока</label><textarea id="lesson-words" required spellcheck="false" placeholder="journey ; dʒɜːni ; путешествие ; Our ___ across Europe took two weeks."></textarea>
+<div class="editor-field"><label class="label" for="lesson-name">Название урока</label><input id="lesson-name" type="text" maxlength="100" required="" placeholder="Например, Урок 4 · Природа"></div>
+<div class="editor-field"><label class="label" for="lesson-words">Слова урока</label><textarea id="lesson-words" required="" spellcheck="false" placeholder="journey ; dʒɜːni ; путешествие ; Our ___ across Europe took two weeks."></textarea>
 <p class="muted">Одна строка на слово. Порядок столбцов — английское слово, транскрипция IPA, перевод, предложение с одним пропуском <code>___</code>. Разделяй столбцы точкой с запятой или табуляцией. Варианты ответа разделяй знаком <code>|</code>.</p></div>
-<div class="dialog-tools"><button class="btn" id="import-button" type="button">Загрузить CSV или TSV</button><input id="import-file" type="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values,text/plain" hidden><button class="btn" id="sample-button" type="button">Скачать шаблон</button><button class="btn primary" id="save-lesson" type="submit">Сохранить урок</button><button class="btn delete-btn" id="delete-lesson" type="button" aria-controls="delete-confirm" aria-expanded="false" hidden>Удалить урок</button></div>
-<div class="delete-confirm" id="delete-confirm" role="group" aria-labelledby="delete-question" hidden><p id="delete-question"></p><div class="dialog-tools"><button class="btn" id="cancel-delete" type="button">Отмена</button><button class="btn delete-btn" id="confirm-delete" type="button">Подтвердить удаление</button></div></div>
+<div class="dialog-tools"><button class="btn" id="import-button" type="button">Загрузить CSV или TSV</button><input id="import-file" type="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values,text/plain" hidden=""><button class="btn" id="sample-button" type="button">Скачать шаблон</button><button class="btn primary" id="save-lesson" type="submit">Сохранить урок</button><button class="btn delete-btn" id="delete-lesson" type="button" aria-controls="delete-confirm" aria-expanded="false" hidden="">Удалить урок</button></div>
+<div class="delete-confirm" id="delete-confirm" role="group" aria-labelledby="delete-question" hidden=""><p id="delete-question"></p><div class="dialog-tools"><button class="btn" id="cancel-delete" type="button">Отмена</button><button class="btn delete-btn" id="confirm-delete" type="button">Подтвердить удаление</button></div></div>
 <p class="editor-message" id="editor-message" role="status"></p></form>
 <section class="download-section"><h3>Поделиться с учениками</h3><p class="muted">Скачай HTML со всеми текущими уроками и отправь ученикам. На своём устройстве они откроют его в браузере.</p><button class="btn" id="export" type="button">Скачать сайт с уроками</button></section>
 </div></dialog>
-<script id="built-in-lessons" type="application/json">
-[
-{"id":"travel","name":"Урок 1 · Путешествия","words":[
-{"en":"journey","ipa":"ˈdʒɜːni","ru":"путешествие|поездка","sentence":"Our ___ across Europe took two weeks."},
-{"en":"luggage","ipa":"ˈlʌɡɪdʒ","ru":"багаж","sentence":"Please put your ___ on the scale at the airport."},
-{"en":"ticket","ipa":"ˈtɪkɪt","ru":"билет","sentence":"You need a ___ to board the train."},
-{"en":"station","ipa":"ˈsteɪʃən","ru":"станция|вокзал","sentence":"The train leaves the ___ at nine."},
-{"en":"abroad","ipa":"əˈbrɔːd","ru":"за границей|за границу","sentence":"She went ___ to study in another country."},
-{"en":"map","ipa":"mæp","ru":"карта","sentence":"We looked at the ___ to find the museum."},
-{"en":"flight","ipa":"flaɪt","ru":"рейс|перелёт|полет|полёт","sentence":"Our ___ to Rome was delayed by an hour."},
-{"en":"suitcase","ipa":"ˈsuːtkeɪs","ru":"чемодан","sentence":"He packed his clothes in a small ___."}
-]},
-{"id":"everyday","name":"Урок 2 · Каждый день","words":[
-{"en":"breakfast","ipa":"ˈbrekfəst","ru":"завтрак","sentence":"We usually have ___ before school."},
-{"en":"usually","ipa":"ˈjuːʒuəli","ru":"обычно|как правило","sentence":"I ___ walk to work, but today I took the bus."},
-{"en":"homework","ipa":"ˈhəʊmwɜːk","ru":"домашнее задание|домашняя работа","sentence":"I did my maths ___ last night."},
-{"en":"early","ipa":"ˈɜːli","ru":"рано|ранний","sentence":"We left ___, before the sun came up."}
-]},
-{"id":"weather","name":"Урок 3 · Погода","words":[
-{"en":"cloudy","ipa":"ˈklaʊdi","ru":"облачный|облачно|пасмурный|пасмурно","sentence":"It is ___ today, so we can't see the sun."},
-{"en":"wind","ipa":"wɪnd","ru":"ветер","sentence":"The strong ___ blew my hat away."},
-{"en":"forecast","ipa":"ˈfɔːkɑːst","ru":"прогноз|прогноз погоды","sentence":"The weather ___ says it will rain tomorrow."},
-{"en":"umbrella","ipa":"ʌmˈbrelə","ru":"зонт|зонтик","sentence":"Take an ___, or you'll get wet in the rain."}
-]}
-]
-</script>
+<script id="built-in-lessons" type="application/json">[{"id":"lesson-6170163e-09c6-4bba-900a-ebc95c8ea8e5","name":"урок 30 ноября","words":[{"en":"truth","ipa":"truːθ","ru":"правда|истина","sentence":"Please tell me the ___."},{"en":"to get there","ipa":"tə ɡet ðeə","ru":"добраться туда","sentence":"It takes ten minutes ___."},{"en":"twice","ipa":"twaɪs","ru":"дважды|два раза","sentence":"I brush my teeth ___ a day."},{"en":"classmate","ipa":"ˈklɑːsmeɪt","ru":"одноклассник|одноклассница","sentence":"Tom is my ___, and we study in the same class."},{"en":"over there","ipa":"ˌəʊvə ˈðeə","ru":"вон там","sentence":"Look! Your bag is ___, next to the window."},{"en":"choose","ipa":"tʃuːz","ru":"выбирать|выбрать","sentence":"You can ___ a red or a blue T-shirt."},{"en":"both","ipa":"bəʊθ","ru":"оба|обе","sentence":"I have two sisters. They are ___ students."}]}]</script>
 <script>
 "use strict";
 
 const $ = (id) => document.getElementById(id);
 const builtIn = JSON.parse($("built-in-lessons").textContent);
-const cleanPage = "<!doctype html>\n" + document.documentElement.outerHTML.replace(`<html lang="ru" data-hosted="">`, `<html lang="ru">`);
+const cleanPage = "<!doctype html>\n" + document.documentElement.outerHTML.replace(`<html lang="ru">`, `<html lang="ru">`);
 const storageKey = "word-orbit-lessons-v1";
 const modeButtons = [...document.querySelectorAll("[data-mode]")];
 const directionButtons = [...document.querySelectorAll("[data-direction]")];
@@ -592,6 +566,4 @@ async function initialize() {
 }
 
 initialize();
-</script>
-</body>
-</html>
+</script></body></html>
